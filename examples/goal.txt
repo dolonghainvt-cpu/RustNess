@@ -1,0 +1,7 @@
+Hãy xây dựng một dịch vụ nhỏ bằng Rust (không dùng crate ngoài) trong thư mục /home/agent/demo:
+1. Một chương trình đọc file CSV (cột: name,score) và in ra điểm trung bình, điểm cao nhất.
+2. Viết ít nhất 3 unit test và chạy `cargo test` để xác nhận.
+3. Viết README ngắn mô tả cách chạy.
+
+Gợi ý phân việc: một agent con viết mã và test, một agent con khác viết README và kiểm tra lại
+cách chạy trên một máy ảo riêng. Agent gốc tổng hợp kết quả, kiểm tra `cargo test` lần cuối rồi gọi finish.

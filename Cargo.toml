@@ -1,0 +1,14 @@
+[package]
+name = "rustness"
+version = "0.1.0"
+edition = "2021"
+description = "Harness chạy nhiều AI agent tự phân việc; mỗi agent có một máy ảo Arch Linux riêng (QEMU/KVM)"
+publish = false
+
+# Không có dependency ngoài: chỉ dùng thư viện chuẩn Rust.
+# Gọi ra ngoài qua các công cụ hệ thống: qemu-system-x86_64, qemu-img, ssh, ssh-keygen, curl.
+[dependencies]
+
+[profile.release]
+opt-level = 3
+debug = false
